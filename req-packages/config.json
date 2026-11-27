@@ -1,8 +1,10 @@
 {
   "version": "NAN",
-  "dependencies": ["ostools"],
+  "dependencies": [
+    "ostools"
+  ],
   "tarballs": [
-    "https://github.com/ususstudios/nvix-package-index/releases/download/packages/req-packages.tar.gz"
+    "https://github.com/UsUsStudios/nvix-package-index/releases/download/packages/req-packages.tar.gz"
   ],
   "tarball_sha256": []
 }

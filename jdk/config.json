@@ -1,0 +1,8 @@
+{
+  "version": "21",
+  "dependencies": [],
+  "tarballs": [
+    "https://github.com/UsUsStudios/nvix-package-index/releases/download/packages/jdk.tar.gz"
+  ],
+  "tarball_sha256": []
+}

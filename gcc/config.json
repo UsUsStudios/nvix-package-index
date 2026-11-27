@@ -1,0 +1,10 @@
+{
+  "version": "13.3.0",
+  "dependencies": [
+    "binutils"
+  ],
+  "tarballs": [
+    "https://github.com/UsUsStudios/nvix-package-index/releases/download/packages/gcc.tar.gz"
+  ],
+  "tarball_sha256": []
+}

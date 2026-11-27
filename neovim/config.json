@@ -1,0 +1,10 @@
+{
+  "version": "9.1.697",
+  "dependencies": [
+    "lua"
+  ],
+  "tarballs": [
+    "https://github.com/UsUsStudios/nvix-package-index/releases/download/packages/nvim.tar.gz"
+  ],
+  "tarball_sha256": []
+}
